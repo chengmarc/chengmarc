@@ -94,7 +94,6 @@ h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; text-transform: u
 .projects-title { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 24px; }
 .group { margin-bottom: 26px; }
 .group .section-label { display: flex; align-items: center; gap: 8px; }
-.group-note { font-size: 0.8rem; color: var(--body); margin: 6px 0 4px; }
 .count { font-size: 0.62rem; letter-spacing: 0; font-weight: 600; color: var(--body); background: var(--control-bg); border: 1px solid var(--control-border); border-radius: 999px; padding: 1px 7px; }
 .projects { list-style: none; }
 .project { display: flex; align-items: center; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--sep); }
