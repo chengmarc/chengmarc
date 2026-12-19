@@ -40,7 +40,7 @@ body::before {
 }
 
 /* Right-aligned, to leave the CN Tower on the wallpaper in view. */
-main { max-width: 860px; margin: 0 0 0 auto; display: flex; flex-direction: column; gap: 20px; }
+main { max-width: 860px; margin: 0 clamp(0px, 10vw - 100px, 160px) 0 auto; display: flex; flex-direction: column; gap: 20px; }
 
 /* The glass: not a live blur, which would be redone on every frame of
    scrolling, but the wallpaper blurred ahead of time (a small copy, made the way
