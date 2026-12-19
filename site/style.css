@@ -71,9 +71,13 @@ h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; text-transform: u
 
 .contact { display: flex; flex-direction: column; gap: 6px; }
 .contact-row { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
-.contact-label { flex-shrink: 0; width: 72px; }
+.contact-label { flex-shrink: 0; width: 84px; }
 .contact-email { font-size: 0.72rem; color: var(--body); }
 .contact-row:hover .contact-email { color: var(--subtitle); }
+/* Education, under the emails: rows like theirs, with the school as the link. */
+.education { margin-top: 14px; }
+.education a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--faint); }
+.education a:hover { color: var(--subtitle); }
 
 .icon-strip { display: flex; align-items: center; flex-wrap: wrap; row-gap: 16px; }
 .icon-group { display: flex; flex-direction: column; gap: 8px; padding: 0 24px; }
