@@ -114,6 +114,9 @@ h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; text-transform: u
 .tag img { filter: brightness(0) invert(0.25); }
 .tag-site { color: #fff; background: #0a6cdf; border-color: #0a6cdf; }
 .tag-site:hover { background: #0b5fc4; }
+/* Not a link: a private repo with no site. */
+.tag-private { color: var(--body); background: none; border-style: dashed; cursor: default; }
+.tag-private:hover { background: none; transform: none; }
 
 /* Phones: one column. */
 @media (max-width: 760px) {
