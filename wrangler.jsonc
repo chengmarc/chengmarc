@@ -1,11 +1,12 @@
-// chengmarc.com on Cloudflare: a Worker that only serves this folder's files
+// chengmarc.com on Cloudflare: a Worker that only serves the site/ folder
 // (static assets, no script). Workers Builds deploys it on every push to
-// main; `npx wrangler deploy` does the same by hand. _redirects sends links
-// to sites that used to live under chengmarc.com to where they are now.
+// main; `npx wrangler deploy` does the same by hand. site/_redirects sends
+// links to sites that used to live under chengmarc.com to where they are now.
+// The rest of this repo (README.md is the GitHub profile) is not published.
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "chengmarc",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "." },
+  "assets": { "directory": "./site" },
   "routes": [{ "pattern": "chengmarc.com", "custom_domain": true }]
 }

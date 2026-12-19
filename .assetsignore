@@ -1,7 +1,0 @@
-# Not part of the site (wrangler.jsonc publishes this folder).
-.git
-.gitattributes
-.gitignore
-.wrangler
-wrangler.jsonc
-node_modules
