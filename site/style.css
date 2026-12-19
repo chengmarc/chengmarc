@@ -101,6 +101,8 @@ h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; text-transform: u
 .project:last-child { border-bottom: none; }
 .project-text { flex: 1; min-width: 0; }
 .project h3 { font-size: 0.98rem; font-weight: 600; line-height: 1.3; }
+/* Repos pinned on github.com/chengmarc; kept in step with the profile by hand. */
+.project h3 .pinned { color: #e3a008; vertical-align: -1px; margin-left: 4px; }
 .project p { font-size: 0.8rem; color: var(--body); line-height: 1.5; margin-top: 2px; }
 .tags { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; flex-shrink: 0; max-width: 320px; }
 .tag {
