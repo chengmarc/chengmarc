@@ -2,9 +2,9 @@
 
 <table>
 <tr valign="middle">
-<td width="110" align="right"><a href="https://github.com/chengmarc/chengmarc.github.io"><img src="https://raw.githubusercontent.com/chengmarc/chengmarc.github.io/main/src/app-icon.svg" width="89"></a></td>
-<td><p><big><b><a href="https://github.com/chengmarc/chengmarc.github.io">Home Page OS - A New Era of Web Browsing</a></b></big></p>
-<a href="https://chromewebstore.google.com/detail/home-page-os/mbfmccadkfdnhojahjehknphgmjkehkp"><img src="https://raw.githubusercontent.com/chengmarc/chengmarc.github.io/main/docs/badges/badge-chrome.svg" height="44"></a> <a href="https://addons.mozilla.org/en-US/firefox/addon/bookmark-os/"><img src="https://raw.githubusercontent.com/chengmarc/chengmarc.github.io/main/docs/badges/badge-firefox.svg" height="44"></a> <a href="https://microsoftedge.microsoft.com/addons/detail/apjbdkedomhbdmknfhcfiniipcjedibc"><img src="https://raw.githubusercontent.com/chengmarc/chengmarc.github.io/main/docs/badges/badge-edge.svg" height="44"></a></td>
+<td width="110" align="right"><a href="https://github.com/chengmarc/home-page-os"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/src/app-icon.svg" width="89"></a></td>
+<td><p><big><b><a href="https://github.com/chengmarc/home-page-os">Home Page OS - A New Era of Web Browsing</a></b></big></p>
+<a href="https://chromewebstore.google.com/detail/home-page-os/mbfmccadkfdnhojahjehknphgmjkehkp"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/docs/badges/badge-chrome.svg" height="44"></a> <a href="https://addons.mozilla.org/en-US/firefox/addon/bookmark-os/"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/docs/badges/badge-firefox.svg" height="44"></a> <a href="https://microsoftedge.microsoft.com/addons/detail/apjbdkedomhbdmknfhcfiniipcjedibc"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/docs/badges/badge-edge.svg" height="44"></a></td>
 </tr>
 <tr valign="middle">
 <td width="110" align="right"><a href="https://github.com/chengmarc/ZimAI"><img src="https://raw.githubusercontent.com/chengmarc/ZimAI/main/src/ui/icon.svg" width="89"></a></td>
