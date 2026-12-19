@@ -87,16 +87,27 @@ h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; text-transform: u
 .icon-group:first-child { padding-left: 0; }
 .icons { display: flex; gap: 8px; }
 .strip-sep { color: var(--faint); font-size: 1.2rem; font-weight: 200; line-height: 1; margin-top: 22px; }
+/* Round, like the tags, and lifted the same small amount on hover. */
 .icon-link {
     display: inline-flex; align-items: center; justify-content: center;
-    width: 38px; height: 38px; border-radius: 10px;
+    width: 36px; height: 36px; border-radius: 999px;
     background: var(--control-bg); border: 1px solid var(--control-border);
-    transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+    transition: background 0.18s ease, transform 0.18s ease;
 }
-.icon-link:hover { background: var(--control-bg-hover); transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
-.icon-link img { width: 22px; height: 22px; display: block; filter: brightness(0) invert(0.3); }
+.icon-link:hover { background: var(--control-bg-hover); transform: translateY(-1px); }
+.icon-link img { width: 18px; height: 18px; display: block; filter: brightness(0) invert(0.23); }
+/* Logos differ in how much of their box they fill: solid badges shrink, thin
+   or wide marks grow, so all read at about the same weight. */
+.icon-link[aria-label="ORCID"] img, .icon-link[aria-label="Farcaster"] img,
+.icon-link[aria-label="Paragraph"] img, .icon-link[aria-label="Steam"] img,
+.icon-link[aria-label="GitHub"] img { width: 17px; height: 17px; }
+.icon-link[aria-label="X"] img { width: 15px; height: 15px; }
+.icon-link[aria-label="Instagram"] img { width: 17px; height: 17px; }
+.icon-link[aria-label="ResearchGate"] img { width: 20px; height: 20px; }
+.icon-link[aria-label="Xiaohongshu"] img { width: 26px; height: 26px; }
+.icon-link[aria-label="WeChat"] img, .icon-link[aria-label="Discord"] img { width: 20px; height: 20px; }
 /* Paragraph's logo is an opaque tile: grey it rather than silhouette it. */
-.icon-link img.icon-img-filtered { border-radius: 4px; filter: grayscale(1); }
+.icon-link img.icon-img-filtered { border-radius: 4px; filter: grayscale(1) brightness(0.6); }
 
 /* Projects: titled groups of rows, each with its Site and Repo tags. */
 .projects-card { padding: 36px 48px 20px; }
