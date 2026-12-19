@@ -32,10 +32,11 @@ body {
     color: var(--name);
     background: #4890cd;
 }
-/* The wallpaper, fixed behind the page as it scrolls. */
+/* The wallpaper, fixed behind the page as it scrolls. 27% across is the CN
+   Tower: anchored there, a narrow screen crops around it and keeps it. */
 body::before {
     content: ''; position: fixed; inset: 0; z-index: -1;
-    background: url('assets/wallpaper.webp') center / cover;
+    background: url('assets/wallpaper.webp') 27% center / cover;
 }
 
 main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
@@ -47,7 +48,7 @@ main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; 
 .card {
     width: 100%;
     background: linear-gradient(rgba(248,248,250,0.65), rgba(248,248,250,0.65)),
-                url('assets/wallpaper-blurred.webp') center / cover fixed;
+                url('assets/wallpaper-blurred.webp') 27% center / cover fixed;
     border: 1px solid rgba(255,255,255,0.5);
     border-radius: 16px;
     box-shadow: 0 0 0 0.5px rgba(0,0,0,0.3), 0 2px 8px rgba(0,0,0,0.15),
