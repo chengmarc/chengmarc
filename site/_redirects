@@ -1,0 +1,4 @@
+# PR Security Gate's viewer was chengmarc.com/pr-security-gate/ while
+# chengmarc.com was on GitHub Pages; it has its own subdomain now.
+/pr-security-gate     https://pr-security-gate.chengmarc.com/        301
+/pr-security-gate/*   https://pr-security-gate.chengmarc.com/:splat  301
