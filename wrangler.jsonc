@@ -2,8 +2,7 @@
 // (static assets, no script). Workers Builds deploys it on every push to
 // main (dashboard Build settings: no build command, deploy command
 // `npx wrangler deploy`, root /); running that command by hand does the
-// same. src/_redirects sends links to sites that used to live under
-// chengmarc.com to where they are now.
+// same.
 // The rest of this repo (README.md is the GitHub profile) is not published.
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
