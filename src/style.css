@@ -57,6 +57,11 @@ main { max-width: 860px; margin: 0 clamp(0px, 10vw - 100px, 160px) 0 auto; displ
     overflow: hidden;
 }
 
+/* The intro card's top: the photo, a circle as tall as the name, contacts and education beside it. */
+.card-left.with-photo { display: flex; align-items: center; gap: 28px; }
+.with-photo .photo { width: 104px; height: 104px; flex: none; border-radius: 50%; object-fit: cover; display: block;
+                     border: 3px solid #fff; box-shadow: 0 2px 12px rgba(0, 0, 0, .16); }
+.with-photo .about { min-width: 0; }
 .card-left   { padding: 40px 48px 28px; }
 .card-hsep   { height: 1px; background: var(--sep); margin: 0 36px; }
 .card-bottom { padding: 22px 48px 28px; }
@@ -65,6 +70,7 @@ h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; text-transform: u
 .name-alt { font-size: 0.8rem; color: var(--subtitle); letter-spacing: 3px; text-transform: uppercase; }
 /* The name, a thin divider, then the emails beside it. */
 .intro-top { display: flex; align-items: center; gap: 24px; margin-bottom: 20px; }
+
 .name-sep { color: var(--faint); font-size: 1.6rem; font-weight: 200; line-height: 1; }
 
 .section-label, .icon-group-label, .contact-label {
@@ -158,6 +164,9 @@ a.contact-row:hover .contact-email { color: var(--subtitle); }
     .card-bottom { padding: 20px 24px 24px; }
     .strip-sep { display: none; }
     .intro-top { flex-direction: column; align-items: flex-start; gap: 16px; }
+    /* The photo above the name instead. */
+    .card-left.with-photo { flex-direction: column; align-items: flex-start; gap: 18px; }
+    .with-photo .photo { width: 96px; height: 96px; }
     .name-sep { display: none; }
     .icon-group, .icon-group:first-child { padding: 0 16px 0 0; }
 }
