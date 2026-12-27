@@ -18,7 +18,7 @@
 </tr>
 <tr valign="middle">
 <td width="110" align="right"><a href="https://github.com/chengmarc/minecraft-citygen"><img src="https://raw.githubusercontent.com/chengmarc/minecraft-citygen/main/src/shared/app-icon.svg" width="89"></a></td>
-<td><p><big><b><a href="https://github.com/chengmarc/minecraft-citygen">Minecraft CityGen - Modular City Generator</a></b></big></p>
+<td><p><big><b><a href="https://github.com/chengmarc/minecraft-citygen">MC CityGen - Minecraft City Generator</a></b></big></p>
 <a href="https://github.com/chengmarc/minecraft-citygen/releases/latest/download/MC.CityGen-setup.exe"><img src="https://raw.githubusercontent.com/chengmarc/minecraft-citygen/main/src/site/badges/download.svg" height="44"></a> <a href="https://apps.microsoft.com/detail/9NPSMX3TB1T7"><img src="https://raw.githubusercontent.com/chengmarc/minecraft-citygen/main/src/site/badges/microsoft-store.svg" height="44"></a> <img src="https://raw.githubusercontent.com/chengmarc/minecraft-citygen/main/src/site/badges/mc.svg" height="44"></td>
 </tr>
 <tr valign="middle">
