@@ -24,7 +24,7 @@
 <tr valign="middle">
 <td width="110" align="right"><a href="https://github.com/chengmarc/wechat-to-ai"><img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/app-icon.svg" width="89"></a></td>
 <td><p><big><b><a href="https://github.com/chengmarc/wechat-to-ai">微信.skill - 让 AI 读懂你的微信</a></b></big></p>
-<img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badge-windows.svg"> <img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badge-claude.svg"></td>
+<img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badge-windows.svg"> <img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badge-macos.svg"> <img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badge-claude.svg"></td>
 </tr>
 <tr valign="middle">
 <td width="110" align="right"><a href="https://github.com/doubletrends/alpha-verify"><img src="https://raw.githubusercontent.com/doubletrends/alpha-verify/master/docs/alphaverify-icon.svg" width="89"></a></td>
