@@ -17,6 +17,11 @@
 <a href="https://github.com/chengmarc/minecraft-citygen/releases/latest/download/MC.CityGen-setup.exe"><img src="https://citygen.chengmarc.com/embedded/badges/download.svg" height="44"></a> <a href="https://apps.microsoft.com/detail/9NPSMX3TB1T7"><img src="https://citygen.chengmarc.com/embedded/badges/microsoft-store.svg" height="44"></a> <img src="https://citygen.chengmarc.com/embedded/badges/mc.svg" height="44"></td>
 </tr>
 <tr valign="middle">
+<td width="110" align="right"><a href="https://github.com/chengmarc/wechat-to-ai"><img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/app-icon.svg" width="89"></a></td>
+<td><p><big><b><a href="https://github.com/chengmarc/wechat-to-ai">微信.skill - 让 AI 读懂你的微信</a></b></big></p>
+<img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badges/windows.svg"> <img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badges/macos.svg"> <img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badges/claude.svg"></td>
+</tr>
+<tr valign="middle">
 <td width="110" align="right"><a href="https://github.com/chengmarc/home-page-os"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/src/app-icon.svg" width="89"></a></td>
 <td><p><big><b><a href="https://github.com/chengmarc/home-page-os">Home Page OS - A New Era of Web Browsing</a></b></big></p>
 <a href="https://chromewebstore.google.com/detail/home-page-os/mbfmccadkfdnhojahjehknphgmjkehkp"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/src/badges/chrome.svg" height="44"></a> <a href="https://addons.mozilla.org/en-US/firefox/addon/homepage-os/"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/src/badges/firefox.svg" height="44"></a> <a href="https://microsoftedge.microsoft.com/addons/detail/apjbdkedomhbdmknfhcfiniipcjedibc"><img src="https://raw.githubusercontent.com/chengmarc/home-page-os/main/src/badges/edge.svg" height="44"></a></td>
@@ -25,11 +30,6 @@
 <td width="110" align="right"><a href="https://github.com/chengmarc/koi-pond"><img src="https://raw.githubusercontent.com/chengmarc/koi-pond/main/src/shared/app-icon.svg" width="89"></a></td>
 <td><p><big><b><a href="https://github.com/chengmarc/koi-pond">Koi Pond - Fish on Your Webpages</a></b></big></p>
 <a href="https://chromewebstore.google.com/detail/koi-pond-fish-on-your-web/kappohdhbponbogmmkgndedgkjjgecen"><img src="https://raw.githubusercontent.com/chengmarc/koi-pond/main/src/site/badges/chrome.svg" height="44"></a> <a href="https://addons.mozilla.org/firefox/addon/koi-pond/"><img src="https://raw.githubusercontent.com/chengmarc/koi-pond/main/src/site/badges/firefox.svg" height="44"></a> <a href="https://microsoftedge.microsoft.com/addons/detail/koi-pond-fish-on-your-we/kdamcemflkbgcafknokilleofcfldndj"><img src="https://raw.githubusercontent.com/chengmarc/koi-pond/main/src/site/badges/edge.svg" height="44"></a></td>
-</tr>
-<tr valign="middle">
-<td width="110" align="right"><a href="https://github.com/chengmarc/wechat-to-ai"><img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/app-icon.svg" width="89"></a></td>
-<td><p><big><b><a href="https://github.com/chengmarc/wechat-to-ai">微信.skill - 让 AI 读懂你的微信</a></b></big></p>
-<img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badges/windows.svg"> <img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badges/macos.svg"> <img src="https://raw.githubusercontent.com/chengmarc/wechat-to-ai/main/docs/badges/claude.svg"></td>
 </tr>
 </table>
 
